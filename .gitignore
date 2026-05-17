@@ -1,0 +1,22 @@
+# Dataset
+dataset.csv
+*.csv
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+.venv/
+env/
+.env/
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp
